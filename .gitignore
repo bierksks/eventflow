@@ -1,0 +1,4 @@
+node_modules/
+api/uploads/
+api/eventflow.db
+app_codigo/
